@@ -1,0 +1,16 @@
+document_id,title,version,release_date,document_type,owner,status,file,section_count
+DEMO-SOP-01,Site Identification Lifecycle,1.0,2026-12-17,SOP,Process Owner,released,DEMO-SOP-01_Site_Identification_Lifecycle.txt,3
+DEMO-GUI-02,Roles and Responsibilities,1.0,2026-12-17,Guidance,Operations Training Lead,released,DEMO-GUI-02_Roles_and_Responsibilities.txt,3
+DEMO-SOP-03,Site Outreach and Contact,1.0,2026-12-17,SOP,Process Owner,released,DEMO-SOP-03_Site_Outreach_and_Contact.txt,3
+DEMO-SOP-04,Confidentiality Agreement (CDA),1.0,2026-12-17,SOP,Demo Legal Liaison,released,DEMO-SOP-04_Confidentiality_Agreement_CDA.txt,3
+DEMO-GUI-05,Site Interest Questionnaire (SIQ),1.0,2026-12-17,Guidance,Feasibility Lead,released,DEMO-GUI-05_Site_Interest_Questionnaire_SIQ.txt,3
+DEMO-SOP-06,Due Diligence (DD),1.0,2026-12-17,SOP,Demo Compliance Liaison,released,DEMO-SOP-06_Due_Diligence_DD.txt,3
+DEMO-GUI-07,Conflict of Interest (COI) Review,1.0,2026-12-17,Guidance,Demo Compliance Liaison,released,DEMO-GUI-07_Conflict_of_Interest_COI_Review.txt,3
+DEMO-GUI-08,Follow-up and Non-response,1.0,2026-12-17,Guidance,Site Outreach Lead,released,DEMO-GUI-08_Follow_up_and_Non_response.txt,3
+DEMO-SOP-09,Site Recommendation and Selection Decision,1.0,2026-12-17,SOP,Selection Decision Owner,released,DEMO-SOP-09_Site_Recommendation_and_Selection_Decision.txt,3
+DEMO-SOP-10,Site Handover (HO),1.0,2026-12-17,SOP,Handover Process Owner,released,DEMO-SOP-10_Site_Handover_HO.txt,3
+DEMO-GUI-11,Study Tracker and Filing,1.0,2026-12-17,Guidance,Records Coordinator,released,DEMO-GUI-11_Study_Tracker_and_Filing.txt,3
+DEMO-GUI-12,Study-specific Feasibility Constraints,1.0,2026-12-17,Guidance,Feasibility Lead,released,DEMO-GUI-12_Study_specific_Feasibility_Constraints.txt,3
+DEMO-GUI-13,Issue Escalation and Exceptions,1.0,2026-12-17,Guidance,Operations Manager,released,DEMO-GUI-13_Issue_Escalation_and_Exceptions.txt,3
+DEMO-SOP-14,Knowledge and Version Control,1.0,2026-12-17,SOP,Demo Knowledge Owner,released,DEMO-SOP-14_Knowledge_and_Version_Control.txt,3
+DEMO-FAQ-15,Site Selection Frequently Asked Questions,1.0,2026-12-17,FAQ,Operations Training Lead,released,DEMO-FAQ-15_Site_Selection_Frequently_Asked_Questions.txt,3
