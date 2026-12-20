@@ -1,0 +1,30 @@
+[data-testid="stHeader"] {background:transparent;height:2.7rem}
+.stMainBlockContainer {max-width:1130px;padding:3.4rem 4.5% 4rem}
+[data-testid="stSidebar"] {border-right:1px solid #dbe6e8}
+[data-testid="stSidebarUserContent"] {padding:1rem 1.25rem}
+[data-testid="stSidebar"] .stButton button {justify-content:flex-start;border:none;background:transparent;padding:.75rem 1rem}
+[data-testid="stSidebar"] .stButton button[kind="primary"] {background:#def3ee;color:#00625c;font-weight:650}
+[data-testid="stSidebar"] .stButton button:hover {background:#edf6f6;color:#00635c}
+[data-testid="stSidebar"] .stButton button p {font-size:.96rem}
+[data-testid="stVerticalBlockBorderWrapper"], [data-testid="stForm"] {background:white}
+.st-key-examples button {height:100%;min-height:5.2rem;text-align:left;padding:.9rem;justify-content:flex-start}
+.st-key-examples button p {font-size:.94rem;line-height:1.4}
+.st-key-examples button span {color:#08776e}
+[data-testid="stMetric"] {background:white;border:1px solid #dce7ea;padding:.8rem 1.15rem;border-radius:14px}
+h1 {font-size:2rem!important;letter-spacing:-.04em;padding-top:0!important}
+h2,h3 {letter-spacing:-.025em}
+.brand {display:flex;align-items:center;gap:12px;margin:0 0 2rem;font-size:23px;font-weight:750;letter-spacing:-1px}
+.brand small {display:block;font-size:12px;color:#587080;font-weight:500;letter-spacing:.2px}
+.eyebrow {font-size:11px;font-weight:700;letter-spacing:1.6px;color:#577382;text-transform:uppercase}
+.banner {display:flex;align-items:center;gap:8px;color:#495f6d;font-size:13px;margin-bottom:.6rem}
+.banner b {background:#dbf1eb;color:#03685d;border-radius:6px;padding:4px 9px;font-size:12px}
+.hero {background:#103d46;border-radius:20px;position:relative;overflow:hidden;padding:36px;color:white}
+.hero img {position:absolute;right:0;top:0;height:100%;width:42%;object-fit:cover}
+.hero strong {display:block;letter-spacing:-1px;font-size:clamp(23px,2.4vw,36px);line-height:1.18;margin:10px 0}
+.hero .eyebrow {color:#95e6d3}
+.hero .copy {position:relative;max-width:68%;color:#cce2e7;font-size:15px}
+.hero .copy strong {color:white}
+@media(max-width:760px) {.hero img{display:none}.hero .copy{max-width:100%}.hero{padding:22px}.stMainBlockContainer{padding:3.4rem 1rem}.banner{align-items:start}}
+
+.brand img {width:44px;height:44px}
+@media(max-width:760px){.st-key-examples button{min-height:2.4rem;padding:.35rem}.hero{padding:14px}.hero .copy{font-size:13px}}
