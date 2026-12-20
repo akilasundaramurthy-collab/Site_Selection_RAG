@@ -1,0 +1,15 @@
+FICTIONAL TRAINING DATA — NOT OFFICIAL COMPANY POLICY
+DEMO-GUI-08 | Follow-up and Non-response | v1.0 | Released 2026-12-17
+Type: Guidance | Owner: Site Outreach Lead (fictional role)
+
+[DEMO-GUI-08 v1.0 §1] Follow-up and Non-response — Standard cadence
+FICTIONAL TRAINING DATA.
+For an interested or non-responsive candidate with an outstanding outreach request, schedule the next routine follow-up three business days after the last successful dispatch. Business days in this exercise are Monday through Friday, excluding the study team's recorded holidays. If the site requests a specific reply date, record that date and defer the routine follow-up until it passes.
+
+[DEMO-GUI-08 v1.0 §2] Follow-up and Non-response — Attempts and escalation
+FICTIONAL TRAINING DATA.
+After two follow-up attempts without a response to the original outreach, the SSS reviews the contact details and asks the SSM whether to make a final attempt, change the contact route, or close the candidate. Closure requires an SSM decision and a documented reason. Silence alone must never be recorded as a site decline.
+
+[DEMO-GUI-08 v1.0 §3] Follow-up and Non-response — Tracking and exceptions
+FICTIONAL TRAINING DATA.
+Record each follow-up attempt with timestamp, channel, result, and next action. The next planned date is not a completed attempt. If a critical study decision date conflicts with the routine cadence, ask the SSM for a documented timing adjustment. This guidance provides illustrative timing only, not a real employer policy.

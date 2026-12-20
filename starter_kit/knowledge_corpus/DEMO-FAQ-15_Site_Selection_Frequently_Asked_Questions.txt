@@ -1,0 +1,15 @@
+FICTIONAL TRAINING DATA — NOT OFFICIAL COMPANY POLICY
+DEMO-FAQ-15 | Site Selection Frequently Asked Questions | v1.0 | Released 2026-12-17
+Type: FAQ | Owner: Operations Training Lead (fictional role)
+
+[DEMO-FAQ-15 v1.0 §1] Site Selection Frequently Asked Questions — Common stage questions
+FICTIONAL TRAINING DATA.
+Can I mark a site selected just because it is interested? No; selection requires the SSM's decision and the readiness gates in DEMO-SOP-09. Can I send confidential protocol material just because a site promises to return a CDA? No; the disclosure gate in DEMO-SOP-04 must be satisfied. Can I mark handover done because I sent the package? No; the receiving Site Owner must accept it under DEMO-SOP-10.
+
+[DEMO-FAQ-15 v1.0 §2] Site Selection Frequently Asked Questions — Common data questions
+FICTIONAL TRAINING DATA.
+Can Planned be counted as Completed? No. Record the actual activity and date, as described in DEMO-GUI-11. What if the response date is missing? Ask the assigned owner to verify it; do not fabricate a date. Does a high patient estimate guarantee selection? No. Consider the estimate basis, feasibility constraints, and documented clearance gates.
+
+[DEMO-FAQ-15 v1.0 §3] Site Selection Frequently Asked Questions — Where to get clarification
+FICTIONAL TRAINING DATA.
+For an unclear process question, seek clarification from the SSM or relevant designated owner. For an outdated document, ask the Demo Knowledge Owner and check DEMO-SOP-14. This FAQ is intentionally limited to the described fictional site selection workflow. It does not contain travel reimbursement, actual employer policy, clinical treatment, contract negotiation instructions, or study-specific regulatory rules.

@@ -1,0 +1,15 @@
+FICTIONAL TRAINING DATA — NOT OFFICIAL COMPANY POLICY
+DEMO-GUI-05 | Site Interest Questionnaire (SIQ) | v1.0 | Released 2026-12-17
+Type: Guidance | Owner: Feasibility Lead (fictional role)
+
+[DEMO-GUI-05 v1.0 §1] Site Interest Questionnaire (SIQ) — Sending the questionnaire
+FICTIONAL TRAINING DATA.
+The Site Interest Questionnaire (SIQ) captures study-specific capacity, investigator expertise, patient population estimates, recruitment assumptions, resource availability, and competing-study considerations. The SSS identifies the approved questionnaire version. If it contains confidential study information, the CDA gate in DEMO-SOP-04 must be satisfied before it is sent. The FSA may coordinate collection when assigned.
+
+[DEMO-GUI-05 v1.0 §2] Site Interest Questionnaire (SIQ) — Completeness review
+FICTIONAL TRAINING DATA.
+A questionnaire is Complete only when all questions marked required have an answer or an explicitly permitted Not Applicable explanation. The SSS checks missing fields, inconsistent patient estimates, and the dates of responses. Flag an unresolved discrepancy as Clarification Required, not Complete. Record receipt date, reviewed version, reviewer, and next action.
+
+[DEMO-GUI-05 v1.0 §3] Site Interest Questionnaire (SIQ) — Feasibility interpretation
+FICTIONAL TRAINING DATA.
+Distinguish a site-reported patient estimate from a validated enrollment commitment. Record the estimate, its basis, and stated limitations. The SSS documents strengths, constraints, and any uncertainties for the recommendation; a high estimate alone never authorizes selection. Retain the original questionnaire and reconciliation notes in the approved demo repository.

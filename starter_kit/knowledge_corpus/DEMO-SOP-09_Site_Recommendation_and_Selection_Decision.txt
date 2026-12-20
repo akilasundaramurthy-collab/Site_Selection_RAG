@@ -1,0 +1,15 @@
+FICTIONAL TRAINING DATA — NOT OFFICIAL COMPANY POLICY
+DEMO-SOP-09 | Site Recommendation and Selection Decision | v1.0 | Released 2026-12-17
+Type: SOP | Owner: Selection Decision Owner (fictional role)
+
+[DEMO-SOP-09 v1.0 §1] Site Recommendation and Selection Decision — Recommendation package
+FICTIONAL TRAINING DATA.
+For each recommended site, compile the current study brief, completed feasibility review, DD clearance, COI clearance, study-specific eligibility assessment, and any applicable CDA evidence. Include the enrollment estimate and assumptions, material constraints, and a concise recommendation. Use evidence links and distinguish site-reported claims from verified facts.
+
+[DEMO-SOP-09 v1.0 §2] Site Recommendation and Selection Decision — Decision gates
+FICTIONAL TRAINING DATA.
+The SSM may record Selected, Reserve, or Not Selected. Final Selected status requires a complete SIQ review, Clear DD, COI clearance, and resolution of all mandatory study-specific constraints. If confidential materials are required before completion of feasibility, the CDA disclosure gate must have been satisfied. Critical unresolved issues cannot be overridden by a favorable enrollment estimate.
+
+[DEMO-SOP-09 v1.0 §3] Site Recommendation and Selection Decision — Rationale and change control
+FICTIONAL TRAINING DATA.
+Record decision date, approver, rationale, and evidence references. Reserve means the candidate is held as a backup, not selected or handed over. If important information changes after approval, reopen the decision, record the change and obtain a new SSM decision. Do not overwrite the prior decision history.

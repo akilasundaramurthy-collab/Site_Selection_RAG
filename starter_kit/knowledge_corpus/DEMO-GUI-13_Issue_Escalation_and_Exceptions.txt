@@ -1,0 +1,15 @@
+FICTIONAL TRAINING DATA — NOT OFFICIAL COMPANY POLICY
+DEMO-GUI-13 | Issue Escalation and Exceptions | v1.0 | Released 2026-12-17
+Type: Guidance | Owner: Operations Manager (fictional role)
+
+[DEMO-GUI-13 v1.0 §1] Issue Escalation and Exceptions — Classify the issue
+FICTIONAL TRAINING DATA.
+A critical issue blocks selection or handover when it affects a mandatory requirement, a confidentiality gate, unresolved DD or COI, or missing required evidence. A non-critical issue is a permitted administrative follow-up that does not affect a required gate. If uncertain which category applies, ask the SSM for classification; do not assume the issue is non-critical.
+
+[DEMO-GUI-13 v1.0 §2] Issue Escalation and Exceptions — Escalation route
+FICTIONAL TRAINING DATA.
+The SSS logs the issue, impact, evidence, owner, and requested resolution date. Escalate operational concerns to the SSM, CDA scope or signature concerns to the Demo Legal Liaison, DD and COI questions to the Demo Compliance Liaison, and receiving-team acceptance issues to the Site Owner and SSM. The receiving owner must acknowledge and document the resolution.
+
+[DEMO-GUI-13 v1.0 §3] Issue Escalation and Exceptions — Operational exception records
+FICTIONAL TRAINING DATA.
+A permitted operational exception must state its scope, reason, approver, expiry or review date, and responsible owner. The SSM may authorize a non-critical administrative exception within delegated authority only. An exception does not waive confidentiality, compliance, or mandatory eligibility gates. Record written evidence before changing the status.

@@ -1,0 +1,15 @@
+FICTIONAL TRAINING DATA — NOT OFFICIAL COMPANY POLICY
+DEMO-GUI-02 | Roles and Responsibilities | v1.0 | Released 2026-12-17
+Type: Guidance | Owner: Operations Training Lead (fictional role)
+
+[DEMO-GUI-02 v1.0 §1] Roles and Responsibilities — Site Selection Specialist (SSS)
+FICTIONAL TRAINING DATA.
+The SSS maintains the study candidate list, conducts approved initial outreach, documents follow-up attempts, coordinates collection of questionnaires, identifies missing information, and prepares the recommendation package. The SSS may record a recommendation but cannot approve final selection, sign confidentiality agreements, grant exceptions, or accept handover on behalf of the receiving team.
+
+[DEMO-GUI-02 v1.0 §2] Roles and Responsibilities — Site Selection Manager (SSM)
+FICTIONAL TRAINING DATA.
+The SSM approves the study brief, reviews candidate recommendations, records the final selection decision, assigns accountable owners for unresolved issues, and approves requests for operational exceptions only within delegated authority. Matters requiring legal or compliance review are referred to that function. The SSM reviews overdue or high-risk cases rather than silently changing status metrics.
+
+[DEMO-GUI-02 v1.0 §3] Roles and Responsibilities — Receiving Site Owner (SO) and Feasibility Support Analyst (FSA)
+FICTIONAL TRAINING DATA.
+The Site Owner reviews the handover package, accepts or returns it with reasons, and owns post-handover coordination. The Feasibility Support Analyst supports questionnaire collection and data reconciliation when assigned by the SSS. The FSA records work performed but does not approve decisions. Ownership changes must be recorded with effective date, accepting owner, and outstanding actions.

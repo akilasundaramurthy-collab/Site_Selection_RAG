@@ -1,0 +1,15 @@
+FICTIONAL TRAINING DATA — NOT OFFICIAL COMPANY POLICY
+DEMO-SOP-01 | Site Identification Lifecycle | v1.0 | Released 2026-12-17
+Type: SOP | Owner: Process Owner (fictional role)
+
+[DEMO-SOP-01 v1.0 §1] Site Identification Lifecycle — Initiation and scope
+FICTIONAL TRAINING DATA.
+The fictional Site Selection Manager (SSM) opens a site identification work package after receiving a study brief. The Site Selection Specialist (SSS) records the study ID, indication, eligible countries, target number of sites, study-specific feasibility criteria, and requested decision date in the Study Tracker. Before contacting any site, the SSS confirms that the brief has been approved by the SSM. Unapproved assumptions are marked provisional and referred back for clarification.
+
+[DEMO-SOP-01 v1.0 §2] Site Identification Lifecycle — Identification and initial assessment
+FICTIONAL TRAINING DATA.
+Use the approved study brief to build a candidate list from the demo Site Directory and approved referrals. Record the source, site identifier, investigator specialty, country, therapeutic experience, and contact status. Deduplicate by study ID and site identifier. The initial list is a longlist, not a commitment to select the site. If a site is outside the eligible countries, retain the reason for exclusion and do not contact it without an approved scope amendment.
+
+[DEMO-SOP-01 v1.0 §3] Site Identification Lifecycle — Stage gates
+FICTIONAL TRAINING DATA.
+The stage sequence is Brief Approved, Candidate Identified, Outreach Started, Feasibility In Review, Decision Recorded, and Handover Complete. A candidate is not considered selected until the SSM records a selection decision. Handover Complete requires acceptance by the receiving Site Owner (SO). Do not interpret a stage label as proof that a required document is complete; inspect the evidence checklist.

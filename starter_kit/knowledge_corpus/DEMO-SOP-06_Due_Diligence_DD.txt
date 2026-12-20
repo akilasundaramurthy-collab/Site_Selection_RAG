@@ -1,0 +1,15 @@
+FICTIONAL TRAINING DATA — NOT OFFICIAL COMPANY POLICY
+DEMO-SOP-06 | Due Diligence (DD) | v1.0 | Released 2026-12-17
+Type: SOP | Owner: Demo Compliance Liaison (fictional role)
+
+[DEMO-SOP-06 v1.0 §1] Due Diligence (DD) — Trigger and scope
+FICTIONAL TRAINING DATA.
+Due diligence (DD) is required in this prototype for every candidate recommended for selection. Check that the documented site identifier, investigator role, and approved eligibility checklist are consistent with the study brief. Record the review date, responsible reviewer, checklist version, and supporting evidence. The checklist is fictional and does not establish real regulatory requirements.
+
+[DEMO-SOP-06 v1.0 §2] Due Diligence (DD) — Unresolved findings
+FICTIONAL TRAINING DATA.
+Use statuses Pending, Clear, or Escalated. Clear requires completion of the approved demo checklist and no unresolved findings. Missing or inconsistent evidence is escalated to the Demo Compliance Liaison; the SSS must not infer that an issue is resolved. An Escalated DD status blocks final selection until written clearance is recorded.
+
+[DEMO-SOP-06 v1.0 §3] Due Diligence (DD) — Evidence and retention
+FICTIONAL TRAINING DATA.
+File the completed checklist and any written clearance in the study-site record. A previous study's DD record is supporting context only and does not satisfy the new study's review. Do not copy unnecessary sensitive personal information into the tracker. Store a reference to authorized evidence rather than reproducing it in free text.

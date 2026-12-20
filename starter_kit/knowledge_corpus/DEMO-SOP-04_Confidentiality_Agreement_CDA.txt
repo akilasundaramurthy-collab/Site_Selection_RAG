@@ -1,0 +1,15 @@
+FICTIONAL TRAINING DATA — NOT OFFICIAL COMPANY POLICY
+DEMO-SOP-04 | Confidentiality Agreement (CDA) | v1.0 | Released 2026-12-17
+Type: SOP | Owner: Demo Legal Liaison (fictional role)
+
+[DEMO-SOP-04 v1.0 §1] Confidentiality Agreement (CDA) — Confidential disclosure gate
+FICTIONAL TRAINING DATA.
+A confidentiality disclosure agreement (CDA) is the fictional agreement used to govern confidential study information in this exercise. Before sending a confidential protocol synopsis, verify that a CDA covering the same study and site is fully executed and that any recorded restrictions allow the disclosure. Interest alone is not sufficient. Non-confidential introductory materials may be shared before CDA execution when approved.
+
+[DEMO-SOP-04 v1.0 §2] Confidentiality Agreement (CDA) — Recording evidence
+FICTIONAL TRAINING DATA.
+Record the CDA status as Not Required, Requested, In Review, Executed, or Blocked. The Executed status requires a stored executed agreement, a verification date, and verifier role. The SSS checks the recorded evidence but must not negotiate or sign agreements. A missing or unsigned copy is not treated as executed.
+
+[DEMO-SOP-04 v1.0 §3] Confidentiality Agreement (CDA) — Existing agreements and exceptions
+FICTIONAL TRAINING DATA.
+When a prior agreement appears to cover the study, send the scope and validity question to the demo Legal Liaison before confidential disclosure. The SSM cannot waive legal restrictions. Mark the disclosure gate Blocked until the designated Legal Liaison confirms applicability in writing or the appropriate agreement is executed. Retain that confirmation with the study-site record.

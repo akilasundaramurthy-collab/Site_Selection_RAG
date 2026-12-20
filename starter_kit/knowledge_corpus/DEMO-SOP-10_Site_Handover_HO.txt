@@ -1,0 +1,15 @@
+FICTIONAL TRAINING DATA — NOT OFFICIAL COMPANY POLICY
+DEMO-SOP-10 | Site Handover (HO) | v1.0 | Released 2026-12-17
+Type: SOP | Owner: Handover Process Owner (fictional role)
+
+[DEMO-SOP-10 v1.0 §1] Site Handover (HO) — Readiness checklist
+FICTIONAL TRAINING DATA.
+Before offering a selected site for handover, the SSS verifies a recorded Selected decision, the current completed feasibility questionnaire, DD and COI clearance, applicable CDA evidence, approved study-specific eligibility assessment, and owner/action notes for permitted non-critical outstanding items. Include documented decision rationale and evidence references. A critical unresolved issue blocks handover.
+
+[DEMO-SOP-10 v1.0 §2] Site Handover (HO) — Submission and acceptance
+FICTIONAL TRAINING DATA.
+The SSS sends the package to the receiving Site Owner and records the submission date and status Handover Submitted. The SO checks completeness and replies Accepted or Returned with a reason. The SO is expected to review within two business days in this fictional process. Handover Complete is recorded only when written acceptance and the acceptance date are captured.
+
+[DEMO-SOP-10 v1.0 §3] Site Handover (HO) — Returned or incomplete packages
+FICTIONAL TRAINING DATA.
+When a package is returned, the SSS retains ownership of the correction, records the reason and action owner, and resubmits after resolution. Do not mark handover complete while it is returned or awaiting acceptance. If review is overdue, escalate to the SSM; the SSS must not accept the package on behalf of the SO.

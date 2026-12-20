@@ -1,0 +1,15 @@
+FICTIONAL TRAINING DATA — NOT OFFICIAL COMPANY POLICY
+DEMO-GUI-12 | Study-specific Feasibility Constraints | v1.0 | Released 2026-12-17
+Type: Guidance | Owner: Feasibility Lead (fictional role)
+
+[DEMO-GUI-12 v1.0 §1] Study-specific Feasibility Constraints — Mandatory and preferred requirements
+FICTIONAL TRAINING DATA.
+The approved study brief classifies each requirement as Mandatory or Preferred. Examples are investigator specialty, patient population, facility capabilities, recruitment capacity, and review-board arrangements. A mandatory requirement must be satisfied or formally revised in the study brief by the appropriate owner before final selection. A preferred requirement may be unmet if the SSM documents the tradeoff.
+
+[DEMO-GUI-12 v1.0 §2] Study-specific Feasibility Constraints — Pediatric example
+FICTIONAL TRAINING DATA.
+For fictional study DEMO-PEDS-01 only, a pediatric-capable facility and access to a pediatric anesthesiology team are mandatory. A children's hospital is preferred, not mandatory. The SSS verifies these capabilities using the questionnaire and documents the evidence. Do not assume this rule applies to other pediatric studies or to actual clinical practice.
+
+[DEMO-GUI-12 v1.0 §3] Study-specific Feasibility Constraints — Review-board example
+FICTIONAL TRAINING DATA.
+For fictional study DEMO-PEDS-01, central review-board participation is preferred; local review-board use is allowed if the designated study owner documents acceptance. For any other study, consult its approved brief instead of inferring requirements. This example is not legal or regulatory guidance.

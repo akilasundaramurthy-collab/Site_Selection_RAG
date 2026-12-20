@@ -1,0 +1,15 @@
+FICTIONAL TRAINING DATA — NOT OFFICIAL COMPANY POLICY
+DEMO-GUI-07 | Conflict of Interest (COI) Review | v1.0 | Released 2026-12-17
+Type: Guidance | Owner: Demo Compliance Liaison (fictional role)
+
+[DEMO-GUI-07 v1.0 §1] Conflict of Interest (COI) Review — Declaration
+FICTIONAL TRAINING DATA.
+The fictional conflict-of-interest (COI) declaration is collected from the designated investigator for each candidate recommended for selection. A status of Received indicates that a declaration was collected, not assessed. Record the date, version, and document reference. Never interpret a disclosed interest as proof of misconduct.
+
+[DEMO-GUI-07 v1.0 §2] Conflict of Interest (COI) Review — Assessment and escalation
+FICTIONAL TRAINING DATA.
+The Demo Compliance Liaison determines whether a disclosure is Cleared, Requires Mitigation, or Unresolved. The SSS does not make this determination. A mitigation requirement must have a documented plan and written clearance before the final decision. An Unresolved declaration blocks selection. The SSM tracks the action and escalates missing responses.
+
+[DEMO-GUI-07 v1.0 §3] Conflict of Interest (COI) Review — Record handling
+FICTIONAL TRAINING DATA.
+Store the declaration and assessment in the restricted demo repository; the general Study Tracker contains only the status, owner, next action, and approved document reference. Do not include personal financial details in the prototype or in routine messages.

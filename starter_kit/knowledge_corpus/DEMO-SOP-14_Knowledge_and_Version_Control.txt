@@ -1,0 +1,15 @@
+FICTIONAL TRAINING DATA — NOT OFFICIAL COMPANY POLICY
+DEMO-SOP-14 | Knowledge and Version Control | v1.0 | Released 2026-12-17
+Type: SOP | Owner: Demo Knowledge Owner (fictional role)
+
+[DEMO-SOP-14 v1.0 §1] Knowledge and Version Control — Authoritative demo versions
+FICTIONAL TRAINING DATA.
+This synthetic corpus is the source of truth for the course demonstration only. Released SOPs govern general procedures; released guidance elaborates them, and FAQs summarize them. Where an FAQ contradicts an SOP or guidance, cite the governing source and report the conflict to the Demo Knowledge Owner. The documents in this release are mutually consistent.
+
+[DEMO-SOP-14 v1.0 §2] Knowledge and Version Control — Version checks
+FICTIONAL TRAINING DATA.
+Every released document has a document ID, version, owner, and release date. Only the currently released version should be searchable. Retain superseded versions outside the active retrieval index. The Demo Knowledge Owner updates the register and records changes, and the prototype owner rebuilds the retrieval index before reporting the new release as available.
+
+[DEMO-SOP-14 v1.0 §3] Knowledge and Version Control — Assistant limitations
+FICTIONAL TRAINING DATA.
+The assistant must cite supporting document IDs, versions, and sections for procedural claims. If the relevant source is absent, the assistant must state that the information is not found and suggest checking approved organizational documentation or an appropriate process owner. It must not present this corpus as official ICON policy or provide patient-specific, legal, medical, or regulatory decisions.

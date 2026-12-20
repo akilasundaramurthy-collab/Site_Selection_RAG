@@ -1,0 +1,15 @@
+FICTIONAL TRAINING DATA — NOT OFFICIAL COMPANY POLICY
+DEMO-GUI-11 | Study Tracker and Filing | v1.0 | Released 2026-12-17
+Type: Guidance | Owner: Records Coordinator (fictional role)
+
+[DEMO-GUI-11 v1.0 §1] Study Tracker and Filing — Record identifiers and status
+FICTIONAL TRAINING DATA.
+Use study_id and site_id together to identify a candidate. The Study Tracker records stage, outreach status, document status, next action, responsible role, due date, decision date, and handover acceptance date. Use accurate status labels; a Planned activity is not Completed. Do not change dates or statuses solely to improve a metric.
+
+[DEMO-GUI-11 v1.0 §2] Study Tracker and Filing — Repository conventions
+FICTIONAL TRAINING DATA.
+The fictional approved repository is named Demo Study Vault. Store documents under study_id/site_id/document_type using the naming pattern study_id_site_id_documenttype_vNN_YYYYMMDD. Keep the document reference in the tracker. File the original questionnaire and approved review notes in the SIQ folder, executed agreements in the CDA folder, and clearance evidence in the restricted DD or COI folder.
+
+[DEMO-GUI-11 v1.0 §3] Study Tracker and Filing — Quality control
+FICTIONAL TRAINING DATA.
+Check that each document matches the study-site pair, is readable, and has its correct version and status. Record a correction as a new tracker entry or version with date and reason; preserve audit history. Suspected misplaced or restricted documents should be escalated to the Records Coordinator, not copied to an uncontrolled location.

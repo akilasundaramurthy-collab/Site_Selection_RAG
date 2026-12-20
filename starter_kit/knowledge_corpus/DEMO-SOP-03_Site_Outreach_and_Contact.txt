@@ -1,0 +1,15 @@
+FICTIONAL TRAINING DATA — NOT OFFICIAL COMPANY POLICY
+DEMO-SOP-03 | Site Outreach and Contact | v1.0 | Released 2026-12-17
+Type: SOP | Owner: Process Owner (fictional role)
+
+[DEMO-SOP-03 v1.0 §1] Site Outreach and Contact — Approved outreach
+FICTIONAL TRAINING DATA.
+Before first outreach, verify the site contact against the approved fictional Site Directory and confirm the study brief is approved. Use the study-approved outreach template and limit the initial message to non-confidential study information. Confirm the recipient is appropriate. Record the date, channel, contact role, outcome, and planned follow-up date in the Study Tracker.
+
+[DEMO-SOP-03 v1.0 §2] Site Outreach and Contact — Site response and attribution
+FICTIONAL TRAINING DATA.
+If the site expresses interest, set outreach status to Interested and document any conditions or questions. A reply is not evidence of feasibility or consent to confidential disclosure. If the site declines, record Declined and the reason if provided. Do not pressure a site to explain a decline; retain only appropriate business information.
+
+[DEMO-SOP-03 v1.0 §3] Site Outreach and Contact — No response
+FICTIONAL TRAINING DATA.
+A lack of response is recorded as Awaiting Response, not Declined. Follow DEMO-GUI-08 for the follow-up cadence, escalation, and closure process. If the contact is invalid, verify or update the contact before starting a new outreach sequence, and retain the previous attempt history.
