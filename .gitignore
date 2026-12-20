@@ -1,0 +1,48 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+.envrc
+.streamlit/secrets.toml
+secrets/
+secrets.*
+credentials*
+*service-account*.json
+config.local.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+# Local Python and editor state
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.*_cache/
+.cache/
+.coverage*
+htmlcov/
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+# Keep the original private evaluation bundle and generated outputs local
+starter_kit/evaluation/
+*.zip
+logs/
+*.log
+results/
+*results*.csv
+*results*.json*
+artifacts/
+runs/
+private/
+.local/
+*.sqlite*
+
+# Private working copies and handoff archives
+submission/

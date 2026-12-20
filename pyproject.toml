@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "siteselect-knowledge-assistant"
+version = "0.1.0"
+description = "Course project for cited answers from fictional site selection procedures"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+app = [
+    "httpx>=0.27,<1",
+    "langchain>=1,<2",
+    "langchain-text-splitters>=1,<2",
+    "langgraph>=1,<2",
+    "langchain-google-genai>=4,<6",
+    "langchain-mistralai>=1,<2",
+    "pinecone>=7",
+    "rank-bm25>=0.2.2,<1",
+    "pydantic>=2,<3",
+    "python-dotenv>=1,<2",
+    "streamlit>=1.40,<2",
+]
+dev = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
